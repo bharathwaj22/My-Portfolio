@@ -67,7 +67,7 @@
 
 // export default Hero;
 import React from "react";
-import image from "../assets/a.png";
+import image from "../assets/bharathwaj.png";
 import { motion } from "framer-motion";
 
 function Hero() {
@@ -101,7 +101,7 @@ function Hero() {
               animate="visible"
               className="pb-7 text-6xl font-thin tracking-tight lg:mt-10 lg:text-6xl max-sm:text-3xl"
             >
-             I'm Abdul Rahman
+             I'm Bharathwaj S
             </motion.h1>
             <motion.span
               variants={container1(0.9)}
@@ -109,7 +109,7 @@ function Hero() {
               animate="visible"
               className="bg-gradient-to-r from-pink-300 via-slate-500 to-purple-500 bg-clip-text text-4xl tracking-tight text-transparent max-sm:text-3xl"
             >
-              React & React Native Developer
+              React Js Developer
             </motion.span>
           </div>
         </div>

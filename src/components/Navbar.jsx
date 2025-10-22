@@ -16,7 +16,7 @@ function Navbar() {
   return (
     <nav className="flex items-center justify-between py-2 ">
       <div className="flex text-3xl flex-shrink-0 items-center">
-        <h1 className="font-extrabold">AR</h1>
+        <h1 className="font-extrabold">BH</h1>
       </div>
 
       <div className="m-8 flex items-center justify-center gap-4 text-2xl">
@@ -27,13 +27,13 @@ function Navbar() {
           Resume
         </button>
 
-        <a href="https://github.com/abdulrahman-mm" target="_blank">
+        <a href="https://github.com/bharathwaj22" target="_blank">
           <FaGithub />
         </a>
-        <a href="https://www.linkedin.com/in/abdulrahman124/" target="_blank">
+        <a href="https://www.linkedin.com/in/bharathwaj-s-0aba95281" target="_blank">
           <FaLinkedin />
         </a>
-        <a href="mailto:www.abdulrahman.mm124@gmail.com" target="_blank">
+        <a href="mailto:www.bharathwajb599@gmail.com" target="_blank">
           <CgMail />
         </a>
       </div>

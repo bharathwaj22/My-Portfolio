@@ -1,5 +1,5 @@
 import React from "react";
-import aboutImg from "../assets/aff1.png";
+import aboutImg from "../assets/bharathwaj.png";
 import { motion } from "framer-motion";
 
 function About() {

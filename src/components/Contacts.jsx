@@ -12,7 +12,7 @@ function Contacts() {
 
     emailjs
       .sendForm("service_6i4za5a", "template_73vwnt1", form.current, {
-        publicKey: "7ihUlmNH72tVXsg9Y",
+        publicKey: "e1K9lWxdXZR7r2dAO",
       })
       .then(
         () => {
